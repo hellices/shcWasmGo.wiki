@@ -1,6 +1,6 @@
 Welcome to the shcWasmGo wiki!
 
-# CNCF landscape webassembly(WASM) 검토
+# 1. CNCF landscape webassembly(WASM) 검토
 ## Specifications
 WASM이 webassembly specification이며 WASI를 준수해야 컨테이너화할 수 있는 듯.
 
@@ -37,7 +37,7 @@ github star 5000 이하는 미검토.
 ### [wasmtime.dev](https://wasmtime.dev/)
 - golang 빌드 예시 없음.
 
-# Go
+# 2. Go로 빌드해보자
 
 ## [official site](https://github.com/golang/go/wiki/WebAssembly#getting-started)
 -  webassembly compile을 fully 지원하지는 않는 듯
